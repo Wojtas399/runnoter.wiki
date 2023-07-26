@@ -12,7 +12,7 @@
    - all health measurements
    - all blood tests
    - all account settings
-# Write an email with request to delete account <br/>
+# Write an email with request to delete account
 ## How to do?
    To do so, write an email to wojtekp26@gmail.com in which you include your email address assigned to the account you want to delete. You will receive a feedback when the account will be deleted successfully.
 ## What data will be deleted?
